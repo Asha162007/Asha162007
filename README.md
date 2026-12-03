@@ -9,18 +9,16 @@ This repository showcases my learning journey through coding practice, assignmen
 🎯 My Goal
 
 To expand my technical knowledge, strengthen my programming skills, and gain practical experience by building real-world applications.
+
 ## 🛠️ Technologies & Tools
 
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap
-- ASP.NET
 - SQL Server
 - Java
 - Python
 - Git & GitHub
-- VS Code
 
 ## 💻 Projects
 
@@ -29,6 +27,7 @@ To expand my technical knowledge, strengthen my programming skills, and gain pra
 - **Credit Card Approval Prediction**
 
 ## 📜 Certifications
+
 - IBM SkillsBuild – Artificial Intelligence
 - NPTEL – Human Computer Interaction (93%, Elite)
 - Salesforce – Agentforce Specialist
@@ -55,7 +54,6 @@ To expand my technical knowledge, strengthen my programming skills, and gain pra
 - **LinkedIn:** [My LinkedIn](https://www.linkedin.com/in/asha-yaramala-65454a387)
 - **Portfolio:** [My Portfolio](https://ashayaramalaportfolio.lovable.app)
 
----
 
 ⭐ Thanks for visiting my repository!
 
