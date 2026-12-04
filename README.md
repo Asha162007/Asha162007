@@ -1,41 +1,54 @@
-HI Everyone👋
-I'm Asha, a B.Tech Information Technology student interested in software development and modern web technologies.
+# Hi there! 👋 I'm Asha
 
-I enjoy exploring new technologies, learning programming concepts, and improving my technical skills. This repository showcases my learning journey through coding practice, assignments, hands-on exercises, and projects in .NET Full Stack Development.
+I'm a **B.Tech Information Technology student (2027)** with a strong interest in Software Development and Full Stack Web Development.
 
-🎯 My Goal
+I enjoy learning new technologies, exploring programming concepts, and developing practical solutions through hands-on projects. This repository represents my learning journey, including coding exercises, assignments, and projects as I continue building my skills in **.NET Full Stack Development**.
 
-To expand my technical knowledge, strengthen my programming skills, and gain practical experience by building real-world applications.
-🛠️ Technologies & Tools
-- HTML5
-- CSS3
-- JavaScript
-- SQL Server
-- Java
-- Python
-- Git & GitHub
-💻 Projects
-- TalentScope – AI-Based Recruitment Portal
-- Hospital Appointment Management System
-- Credit Card Approval Prediction
-📜 Certifications
+## 🎯 Career Objective
+
+To continuously enhance my technical knowledge, strengthen my development skills, and gain hands-on experience by designing and building efficient, scalable, and user-friendly applications.
+
+## 🛠️ Technical Skills
+
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Programming Languages:** Java, Python
+- **Database:** SQL Server
+- **Tools & Platforms:** Git, GitHub
+
+## 💻 Projects
+
+- **TalentScope** – AI-Based Recruitment Portal
+- **Hospital Appointment Management System** – Web-based appointment management application
+- **Credit Card Approval Prediction** – Machine Learning-based prediction system
+
+## 📜 Certifications
+
 - IBM SkillsBuild – Artificial Intelligence
 - NPTEL – Human Computer Interaction (93%, Elite)
 - Salesforce – Agentforce Specialist
 - SmartBridge – Data Analytics with Power BI
-🎯 Learning Goals
-- Improve frontend development skills.
-- Learn backend development.
-- Understand database connectivity.
-- Build responsive web applications.
-- Develop real-world full-stack projects.
-👩‍💻 About Me
-- 🎓 B.Tech Information Technology (2027)
+
+## 📚 Currently Learning & Improving
+
+- Frontend Development and Responsive Web Design
+- Backend Development
+- Database Management and Connectivity
+- .NET Full Stack Development
+- Building real-world web applications
+
+## 👩‍💻 About Me
+
+- 🎓 B.Tech in Information Technology | 2027
 - 💻 Aspiring Full Stack Developer
-- 🌱 Always learning new technologies.
-- 🚀 Passionate about coding and problem-solving.
-🌐 Connect With Me
-- GitHub: Asha162007
-- LinkedIn: My LinkedIn
-- Portfolio: My Portfolio
-⭐ Thanks for visiting my repository!
+- 🌱 Passionate about continuous learning and technology
+- 🚀 Interested in software development and problem-solving
+
+## 🌐 Connect With Me
+
+- **GitHub:** [Asha162007](https://github.com/Asha162007)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/asha-yaramala-65454a387/)
+- **Portfolio:** [Visit my Portfolio](https://ashayaramalaportfolio.lovable.app/)
+
+---
+
+⭐ Thank you for visiting my profile! Feel free to explore my repositories and follow my journey in software development.
