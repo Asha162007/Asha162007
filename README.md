@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Asha
+# Hi  👋 I'm Asha
 
 I'm a **B.Tech Information Technology student (2027)** with a strong interest in Software Development and Full Stack Web Development.
 
